@@ -15,3 +15,19 @@ specific features.
 ## 1- Data Jobs Dashboard #1
 ![power bi dashboard](/Images/Project%201%20Page%201.png
 )
+## Some of the Power BI Skills that have been utlized for this project are below ##
+- Dashboard Layout & Design
+- Power Query (ETL & Data Shaping)
+- Basic Data Modeling (Table
+Relationships)
+- Implicit Measures & Standard
+aggregations
+- Core Charts (Bar, Line, Area,
+olumn)
+
+- KPI Cards & Detailed Data Tables
+- Interactive Slicers for Filtering
+Buttons & Bookmarks for Page
+
+==> [**View The Full Project(README)**](/Data%20Jobs%20dashboard%20%231/README.md)
+
