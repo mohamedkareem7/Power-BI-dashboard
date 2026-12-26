@@ -45,5 +45,6 @@ Relationships)
 - KPI Cards
 - Interactive Slicers for Filtering
 Buttons
-==> [**View The Full Project(README)**]
+==> [**View The Full Project(README)**](/Data%20Jobs%20dashboard%20%232/README.md)
+
 
