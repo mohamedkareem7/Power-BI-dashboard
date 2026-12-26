@@ -11,8 +11,7 @@ interface to quickly explore crucial market trends and
 compensation insights.
 
 ## Skills showcased:
-- **Data Transformation (ETL) with Power Query:**
-Cleaned,shaped and prepared the raw data for analysis by handling blanks, typos, changing data types, creating new columns.
+
 
 - **Explicit measuress:**
 Fomulated measures to get key insights and kpis using measures like **median yearly salary**, **median hourly salary** and **job count**

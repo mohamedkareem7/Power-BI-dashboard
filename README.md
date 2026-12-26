@@ -31,3 +31,19 @@ Buttons & Bookmarks for Page
 
 ==> [**View The Full Project(README)**](/Data%20Jobs%20dashboard%20%231/README.md)
 
+
+## 2- Data Jobs Dashboard #2
+
+![Power BI dashboard 2](/Images/Project%202.png)
+## Some of the Power BI Skills that have been utlized for this project are below ##
+- Dashboard Layout & Design
+- Parameters
+- Basic Data Modeling (Table
+Relationships)
+- Explicit measures
+- Core Charts 
+- KPI Cards
+- Interactive Slicers for Filtering
+Buttons
+==> [**View The Full Project(README)**]
+
